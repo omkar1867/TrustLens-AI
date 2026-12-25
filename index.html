@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="TRUSTLENS AI helps students screen suspicious internships, scholarships, certificates and websites.">
+  <title>TRUSTLENS AI — Verify before you trust</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-icon">T</span> TRUSTLENS<span class="brand-ai">AI</span></a>
+  <nav><a href="#how">How it works</a><a href="#about">About</a><a class="nav-cta" href="#scanner">Scan an offer ↗</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow"><span class="pulse"></span> STUDENT-FIRST TRUST SCREENING</div>
+  <h1>Pause. Check.<br><span>Then trust.</span></h1>
+  <p class="hero-copy">Screen suspicious internships, scholarships, certificates and links before you share your data or make a payment.</p>
+  <a class="primary-btn" href="#scanner">Check an opportunity <span>↗</span></a>
+  <div class="hero-note"><span>◎</span> Preliminary screening · Evidence-led · Free to use</div>
+  <div class="orb orb-one"></div><div class="orb orb-two"></div>
+</section>
+
+<section class="scanner-section" id="scanner">
+  <div class="section-heading"><div><div class="eyebrow">01 / THE SCANNER</div><h2>What do you want to check?</h2></div><span class="step-tag">Takes less than a minute</span></div>
+  <div class="scanner-card">
+    <div class="tabs">
+      <button class="tab active" data-tab="opportunity">Opportunity details</button>
+      <button class="tab" data-tab="link">Website link</button>
+    </div>
+    <form id="scanForm">
+      <label for="url">Website or registration link <span>OPTIONAL</span></label>
+      <input id="url" type="text" placeholder="https://example.com/apply">
+      <label for="description">Paste the offer, message or description <span>OPTIONAL</span></label>
+      <textarea id="description" rows="6" placeholder="Paste internship details, scholarship message, certificate claim or suspicious text here..."></textarea>
+      <div class="form-foot"><span>Do not paste passwords, OTPs or private personal information.</span><button class="primary-btn" type="submit" id="scanBtn">Analyze now <span>→</span></button></div>
+    </form>
+  </div>
+  <div id="result" class="result hidden" aria-live="polite"></div>
+</section>
+
+<section class="how-section" id="how">
+  <div class="eyebrow">02 / HOW IT WORKS</div><h2>Clarity, not false certainty.</h2>
+  <div class="feature-grid">
+    <article><div class="feature-no">01</div><h3>Submit the details</h3><p>Enter a public URL or paste the text of an opportunity. Never share confidential information.</p></article>
+    <article><div class="feature-no">02</div><h3>Screen warning signals</h3><p>TRUSTLENS checks basic URL patterns and common pressure, payment and credential warning phrases.</p></article>
+    <article><div class="feature-no">03</div><h3>Review the evidence</h3><p>Read each signal and verify the organization independently before taking action.</p></article>
+  </div>
+</section>
+
+<section class="about-section" id="about">
+  <div><div class="eyebrow">03 / OUR PRINCIPLE</div><h2>Trust should be<br><span>earned, not assumed.</span></h2></div>
+  <p>TRUSTLENS AI is a student-focused screening tool. It does not certify organizations, confirm identities, browse a website, or query government/company registries. Its score reflects only the limited checks shown in the report.</p>
+</section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-icon">T</span> TRUSTLENS<span class="brand-ai">AI</span></a><span>Built for safer student decisions.</span><span>© 2026 TRUSTLENS AI</span></footer>
+<script src="/static/app.js"></script>
+</body></html>
